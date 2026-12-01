@@ -4,7 +4,7 @@ Applied mathematician (MSc) working on quantitative research: probability, stoch
 
 **Current project**
 
-[temporal-ofi-crypto](https://github.com/jacquesjaguar/temporal-ofi-crypto): does the time structure of order-flow imbalance improve out-of-sample prediction of short-horizon price moves, and does it transfer across assets and exchanges? BTC/ETH on Binance and OKX. *In progress.*
+[futures-order-flow-network](https://github.com/jacquesjaguar/futures-order-flow-network): does order flow in one market predict short-horizon price moves in another? A lead–lag network across six CME futures: equity indices, Treasury notes, euro, crude oil and gold. *In progress.*
 
 **How I work**
 - Question first, then data: every model starts from a precise, falsifiable hypothesis.
